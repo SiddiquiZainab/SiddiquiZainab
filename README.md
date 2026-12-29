@@ -1,36 +1,45 @@
-# About Zainab Siddiqui
+# Hi, I'm Zainab Siddiqui 👋
 
-## Introduction
-Hi, I'm Zainab Siddiqui, a passionate AI Developer with experience in developing models for complex problems.
+### Applied AI Engineer | LLM Systems | RAG | Agentic AI | Python
 
-## Skills
-- Programming: Python
-- Machine Learning & Deep Learning: TensorFlow, PyTorch, Scikit-learn, Pandas, Numpy
-- Generative AI & Agentic AI: LLMs, HuggingFace, Langchain, Langgraph, CrewAI, Semantic Kernel, AutoGen
-- Big Data: Hadoop, Hive, HBase, Spark (PySpark), MapReduce, YARN
-- Web Development: Streamlit, Gardio, Flask
-- Tools: Git, Jupyter, PyCharm, Google Colab, VS Code, Knime, Alteryx, PowerBI, Tableau, DataBricks, AWS Sagemaker, FastAPI
+I build practical AI applications and backend systems, with a focus on retrieval, conversational workflows, secure service design, integrations, and evaluation.
 
-## Projects
+I enjoy taking an AI use case from problem definition and architecture through implementation, testing, and a reproducible demo.
 
-### [Song Lyrics Generation Model](https://github.com/SiddiquiZainab/Song-Lyrics-Generation-Model)
-A machine learning model for generating song lyrics using advanced neural network techniques. This model leverages Bi-directional LSTM to create coherent and creative lyrics in various styles.
+## Featured Projects
 
-### [Fruit Classification Using Transfer Learning](https://github.com/SiddiquiZainab/FruitC)
-A deep learning model for accurate classification  of 10 fruit categories. The objective is to build a model that can accurately identify the type of fruit based on images.
+### 1. [Zero-Trust RAG](https://github.com/SiddiquiZainab/zero-trust-rag)
+A security-focused retrieval-augmented generation service with role- and clearance-filtered retrieval, hybrid search, reciprocal rank fusion, source attribution, FastAPI, Qdrant, and Docker Compose.
 
-### [Student Concentration Detection](https://github.com/SiddiquiZainab/Student_Concentration_Detection)
-A computer vision project for detecting student concentration levels using image classification techniques. The concentration levels can be broadly one of these two: engaged and not engaged, which have 3 sub-categories each. So, the model predicts one level out of 6.
+### 2. [Conversation Intelligence Platform](https://github.com/SiddiquiZainab/conversation-intelligence-platform)
+A voice-conversation capture and transcription prototype with chunk processing, transcript management, and Google Drive integration. The README documents the current capabilities separately from planned intelligence features.
 
-### [Heart Disease Prediction](https://github.com/SiddiquiZainab/Heart-Disease-Prediction)
-A project about predicting heart disease using machine learning models and ensemble methods. It is a classification of a patient based on clinical parameters into healthy and not healthy in terms of heart. Evaluations are done using the Cleveland dataset.
+### 3. [Smart Citizen UAE](https://github.com/SiddiquiZainab/smart-citizen-uae)
+A bilingual Arabic/English UAE GovTech dashboard concept. Dashboard metrics are simulated and should not be interpreted as official government statistics.
 
-### [Streamlit Web Application For Analyzing Sentiment](https://github.com/SiddiquiZainab/Sentiment)
-A web application for sentiment analysis built using Streamlit. The application analyzes digital text to determine if the emotional tone of the message is positive, negative, or neutral.
+### 4. [SemanticSearch](https://github.com/SiddiquiZainab/SemanticSearch)
+A multimodal semantic image-search project exploring CLIP embeddings, FAISS, FastAPI, and a Streamlit interface.
 
-## Education
-- PGP in Data Science, Great Lakes (in association with UT Austin) (2022)
-- Bachelor's of Technology (2017)
+### 5. [Student Concentration Detection](https://github.com/SiddiquiZainab/Student_Concentration_Detection)
+A computer-vision classification case study for student-engagement categories, with the reported dataset and evaluation results documented in the repository.
 
-## Contact
-- LinkedIn: [Zainab Siddiqui](https://www.linkedin.com/in/siddiquizainab/)
+## Technical Focus
+
+- **Languages:** Python
+- **AI/ML:** Machine Learning, Deep Learning, NLP, Computer Vision, LLM applications
+- **LLM / Retrieval:** RAG, embeddings, hybrid retrieval, vector search, evaluation
+- **Backend / APIs:** FastAPI, REST APIs
+- **Data / Infrastructure:** PostgreSQL, Qdrant, Docker, GitHub Actions
+- **Developer workflow:** Git, pytest, reproducible project documentation
+
+
+## Currently Exploring
+
+- Reliable conversational AI and agent workflows
+- Evaluation and observability for LLM applications
+- Secure retrieval and tool-enabled AI systems
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/siddiquizainab/)
+- [GitHub](https://github.com/SiddiquiZainab)
